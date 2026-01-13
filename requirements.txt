@@ -1,0 +1,12 @@
+numpy>=2.0.0
+opencv-python>=4.8.0
+matplotlib>=3.8.0
+plotly>=5.0.0
+gtsam>=4.2.0
+tqdm>=4.65.0
+jupyter>=1.0.0
+
+# Optional: For SuperGlue neural feature matching
+# Uncomment if you want to use SuperGlueFeatureMatcher
+# torch>=2.0.0
+# torchvision>=0.15.0
